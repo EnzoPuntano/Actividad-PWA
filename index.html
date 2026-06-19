@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PWA OCR y Geolocalización</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <script src="https://unpkg.com/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>PWA OCR y Geolocalización</h1>
+
+    <div class="card">
+
+        <h2>Captura de Imagen</h2>
+
+        <input type="file" id="imageGallery" accept="image/*" style="display:none;">
+        <input type="file" id="imageCamera" accept="image/*" capture="environment" style="display:none;">
+
+        <button id="btnGallery">Elegir de galería</button>
+        <button id="btnCamera">Abrir cámara</button>
+
+        <img id="preview">
+
+        <button id="btnOCR">
+            Extraer Texto
+        </button>
+
+        <textarea
+            id="resultText"
+            placeholder="Texto reconocido...">
+        </textarea>
+
+        <button id="copyBtn">
+            Copiar Texto
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Geolocalización</h2>
+
+        <button id="btnLocation">
+            Obtener Ubicación
+        </button>
+
+        <p id="coords"></p>
+
+        <div id="map"></div>
+
+    </div>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

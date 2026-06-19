@@ -1,0 +1,140 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color:#e5e7eb;
+    padding:20px;
+    min-height:100vh;
+}
+
+/* CONTENEDOR */
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+/* TITULO */
+h1{
+    text-align:center;
+    font-size:2rem;
+    font-weight:700;
+    margin-bottom:25px;
+    color:#ffffff;
+    letter-spacing:1px;
+}
+
+/* CARDS MODERNAS */
+.card{
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-radius:18px;
+    padding:22px;
+    margin-bottom:25px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+/* TITULOS DE CARD */
+.card h2{
+    margin-bottom:15px;
+    color:#93c5fd;
+    font-size:1.2rem;
+}
+
+/* INPUT FILE MODERNO */
+input[type="file"]{
+    width:100%;
+    padding:12px;
+    border:2px dashed rgba(255,255,255,0.3);
+    border-radius:12px;
+    background: rgba(255,255,255,0.05);
+    color:#e5e7eb;
+    margin-bottom:15px;
+}
+
+/* BOTONES */
+button{
+    background: #3b82f6;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:600;
+
+    margin-top:10px;
+    margin-right:10px;
+
+    transition: all .25s ease;
+    box-shadow: 0 6px 15px rgba(37,99,235,0.3);
+}
+
+button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(37,99,235,0.45);
+}
+
+/* PREVIEW IMAGEN */
+#preview{
+    width:100%;
+    max-height:420px;
+    object-fit:contain;
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,0.15);
+    margin-top:15px;
+}
+
+/* TEXTAREA */
+textarea{
+    width:100%;
+    min-height:180px;
+    margin-top:15px;
+    padding:14px;
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.06);
+    color:#e5e7eb;
+
+    font-size:14px;
+    outline:none;
+}
+
+/* COORDENADAS */
+#coords{
+    margin-top:15px;
+    padding:12px;
+    background: rgba(59,130,246,0.15);
+    border:1px solid rgba(59,130,246,0.3);
+    border-radius:10px;
+    font-weight:600;
+    color:#bfdbfe;
+}
+
+/* MAPA */
+#map{
+    height:400px;
+    border-radius:14px;
+    overflow:hidden;
+    margin-top:15px;
+    border:1px solid rgba(255,255,255,0.15);
+}
+
+/* SCROLLBAR (opcional pro) */
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#3b82f6;
+    border-radius:10px;
+}
