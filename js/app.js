@@ -55,19 +55,39 @@ btnOCR.addEventListener("click", async () => {
 
     try {
 
-        const { data: { text } } = await Tesseract.recognize(
-            currentFile,
-            'spa',
-            {
-                logger: m => console.log(m)
-            }
-        );
+        const reader = new FileReader();
 
-        resultText.value = text;
+        reader.onload = async function(e) {
+
+            try {
+
+                const { data: { text } } = await Tesseract.recognize(
+                    e.target.result,
+                    'spa',
+                    {
+                        logger: m => console.log(m)
+                    }
+                );
+
+                resultText.value = text;
+
+            } catch (err) {
+
+                console.error(err);
+                alert("Error OCR: " + err.message);
+                resultText.value = "Error al procesar imagen";
+
+            }
+        };
+
+        reader.readAsDataURL(currentFile);
 
     } catch (err) {
+
         console.error(err);
-        resultText.value = "Error al procesar imagen";
+        alert("Error archivo: " + err.message);
+        resultText.value = "Error al leer imagen";
+
     }
 });
 
